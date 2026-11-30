@@ -401,3 +401,4 @@ section.regs:after,section#links:after,section#sponsors:after{width:320px;height
 .ticker{background:#0a1f2b!important;border-bottom:3px solid #ff7a1a!important}
 .tklab{background:#ff7a1a!important;color:#fff!important}
 .tkt a::after{background:#ff7a1a!important}
+@media(max-width:380px){.follow{gap:8px!important;padding:6px 8px!important}.follow .ft b{font-size:13px!important;white-space:nowrap}.follow .fl{gap:6px!important}.follow .fl a{width:28px!important;height:28px!important}.follow .fl a svg{width:15px!important;height:15px!important}}
