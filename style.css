@@ -21,6 +21,7 @@ header.nav{position:sticky;top:0;z-index:50;background:rgba(15,42,71,.94);backdr
 .tag{display:inline-block;background:rgba(246,201,69,.16);color:var(--gold);border:1px solid rgba(246,201,69,.5);padding:4px 16px;border-radius:999px;font-weight:500;font-size:15px;margin-bottom:18px}
 h1{font-size:clamp(34px,5.4vw,62px);line-height:1.25;font-weight:700}
 h1 em{font-style:normal;color:var(--gold)}
+.hero h1 em{font-size:.8em;line-height:1.4}
 .hero p.lead{font-size:20px;color:#d6e6ea;margin:20px 0 30px;max-width:620px}
 .btns{display:flex;gap:12px;flex-wrap:wrap}
 .btn{display:inline-block;padding:13px 28px;border-radius:14px;font-weight:700;text-decoration:none;font-size:17px}
