@@ -73,8 +73,8 @@
   if (window.__bnCfa) return;
   window.__bnCfa = 1;
   var s = document.createElement('script');
+  s.type = 'module';
   s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
-  s.defer = true;
-  s.setAttribute('data-cf-beacon', '{"token":"083251c126ff4a65a33996bd3128dd2d"}');
+  s.setAttribute('data-cf-beacon', '{"token":"f2e29d8f99de473ea6e5c54b1c1641dc"}');
   (document.body || document.documentElement).appendChild(s);
 })();
