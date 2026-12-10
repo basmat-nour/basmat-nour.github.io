@@ -67,3 +67,14 @@
     deferred = null;
   });
 })();
+
+/* Cloudflare Web Analytics: privacy-first page views (no cookies, no personal data) */
+(function () {
+  if (window.__bnCfa) return;
+  window.__bnCfa = 1;
+  var s = document.createElement('script');
+  s.src = 'https://static.cloudflareinsights.com/beacon.min.js';
+  s.defer = true;
+  s.setAttribute('data-cf-beacon', '{"token":"083251c126ff4a65a33996bd3128dd2d"}');
+  (document.body || document.documentElement).appendChild(s);
+})();

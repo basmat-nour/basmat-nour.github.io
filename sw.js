@@ -1,5 +1,5 @@
 /* Basmat Nour - service worker (offline support) */
-const VERSION = 'basmat-nour-v3';
+const VERSION = 'basmat-nour-v4';
 const CACHE = 'bn-' + VERSION;
 
 const CORE = [
