@@ -13,8 +13,9 @@
   "background_color": "#0a1f2b",
   "categories": ["education", "sports", "nonprofit"],
   "icons": [
-    { "src": "icon-full-root.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "any" },
-    { "src": "icon-full-root.svg", "sizes": "any", "type": "image/svg+xml", "purpose": "maskable" }
+    { "src": "icon-full-root.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-full-root.svg", "sizes": "192x192", "type": "image/svg+xml", "purpose": "any" },
+    { "src": "icon-full-root.svg", "sizes": "512x512", "type": "image/svg+xml", "purpose": "maskable" }
   ],
   "shortcuts": [
     { "name": "مبادرة جسور", "short_name": "جسور", "url": "./jusoor.html", "icons": [{ "src": "icon-192.png", "sizes": "192x192" }] },
