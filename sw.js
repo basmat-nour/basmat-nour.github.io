@@ -1,5 +1,5 @@
 /* Basmat Nour - service worker (offline support) */
-const VERSION = 'basmat-nour-v5';
+const VERSION = 'basmat-nour-v6';
 const CACHE = 'bn-' + VERSION;
 
 const CORE = [
@@ -28,10 +28,10 @@ const CORE = [
   'logo-basmat.png',
   'logo-jusoor.png',
   'nsa-400.woff',
-  'icon-192.png',
-  'icon-512.png',
-  'icon-maskable-512.png',
-  'apple-touch-icon.png',
+  'icon-192-lockup.png',
+  'icon-512-lockup.png',
+  'icon-maskable-512-lockup.png',
+  'apple-touch-icon-180.png',
   'favicon-32.png',
   'h3.jpg', 'h4.jpg', 'h5.jpg', 'h6.jpg', 'h7.jpg',
   'a1.jpg', 'a2.jpg', 'a8.jpg',
