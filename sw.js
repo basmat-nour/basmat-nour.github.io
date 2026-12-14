@@ -1,5 +1,5 @@
 /* Basmat Nour - service worker (offline support) */
-const VERSION = 'basmat-nour-v6';
+const VERSION = 'basmat-nour-v7';
 const CACHE = 'bn-' + VERSION;
 
 const CORE = [
@@ -24,7 +24,6 @@ const CORE = [
   'jusoor-schedule-en.html',
   'style.css',
   'pwa.js',
-  'manifest.webmanifest',
   'logo-basmat.png',
   'logo-jusoor.png',
   'nsa-400.woff',
@@ -90,6 +89,19 @@ async function networkFirst(event) {
   }
 }
 
+/* The web app manifest is always fetched from the network: a cached copy makes
+   Chrome install or update the app with an old icon and an old splash screen. */
+async function manifestNetworkFirst(request) {
+  try {
+    const response = await fetch(request, { cache: 'no-cache' });
+    if (response) return response;
+  } catch (e) {}
+  const cache = await caches.open(CACHE);
+  const cached = await cache.match(request, { ignoreSearch: true });
+  if (cached) return cached;
+  return new Response('', { status: 504, statusText: 'offline' });
+}
+
 async function cacheFirst(request) {
   const cache = await caches.open(CACHE);
   const cached = await cache.match(request, { ignoreSearch: true });
@@ -111,6 +123,11 @@ self.addEventListener('fetch', (event) => {
   if (request.method !== 'GET') return;
   const url = new URL(request.url);
   if (url.origin !== self.location.origin) return; // facebook embeds etc: leave to network
+
+  if (request.destination === 'manifest' || url.pathname.endsWith('/manifest.webmanifest')) {
+    event.respondWith(manifestNetworkFirst(request));
+    return;
+  }
 
   if (request.mode === 'navigate') {
     event.respondWith(networkFirst(event));
