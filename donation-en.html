@@ -380,5 +380,27 @@
   syncSubs();
 })();
 </script>
+<script>
+(function(){
+var FORM='https://docs.google.com/forms/d/e/1FAIpQLSf4XI0PYfuVx9O2qSG0bxgD1i6n1hWSv6_SfdL9fTmQXpxugQ/viewform';
+var ENTRY='entry.1573656846';
+var EN={'Orphan sponsorship':'\u0643\u0641\u0627\u0644\u0629 \u0627\u0644\u064a\u062a\u064a\u0645','Community and psychological support':'\u0627\u0644\u062f\u0639\u0645 \u0627\u0644\u0646\u0641\u0633\u064a \u0648\u0627\u0644\u0645\u062c\u062a\u0645\u0639\u064a','Economic empowerment for young people':'\u062a\u0645\u0643\u064a\u0646 \u0627\u0644\u0634\u0628\u0627\u0628 \u0645\u0647\u0646\u064a\u0627\u064b \u0648\u0627\u0642\u062a\u0635\u0627\u062f\u064a\u0627\u064b','Support the World Cup project':'\u0627\u062f\u0639\u0645 \u0645\u0634\u0631\u0648\u0639 \u0643\u0623\u0633 \u0627\u0644\u0639\u0627\u0644\u0645','Support the Jusoor initiative':'\u062f\u0639\u0645 \u0645\u0628\u0627\u062f\u0631\u0629 \u062c\u0633\u0648\u0631','Social assistance':'\u0627\u0644\u0645\u0633\u0627\u0639\u062f\u0627\u062a \u0627\u0644\u0627\u062c\u062a\u0645\u0627\u0639\u064a\u0629'};
+function go(v){
+  if(!v) return;
+  var area=EN[v]||v;
+  window.open(FORM+'?'+ENTRY+'='+encodeURIComponent(area),'_blank','noopener');
+}
+Array.prototype.forEach.call(document.querySelectorAll('.cat'),function(card){
+  var v=card.getAttribute('data-pick');
+  if(!v) return;
+  card.style.cursor='pointer';
+  card.setAttribute('role','link');
+  card.setAttribute('tabindex','0');
+  card.setAttribute('aria-label','\u0627\u062e\u062a\u0627\u0631 \u0627\u0644\u0645\u062c\u0627\u0644 \u0648\u0627\u0641\u062a\u062d \u0627\u0644\u0627\u0633\u062a\u0645\u0627\u0631\u0629');
+  card.addEventListener('click',function(e){ e.preventDefault(); go(v); });
+  card.addEventListener('keydown',function(e){ if(e.key==='Enter'||e.key===' '){ e.preventDefault(); go(v); } });
+});
+})();
+</script>
 </body>
 </html>
