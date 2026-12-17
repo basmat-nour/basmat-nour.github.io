@@ -64,6 +64,24 @@
     <xhtml:link rel="alternate" hreflang="x-default" href="https://basmatnour.org.eg/jusoor.html"/>
   </url>
   <url>
+    <loc>https://basmatnour.org.eg/jusoor-schedule.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://basmatnour.org.eg/jusoor-schedule.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://basmatnour.org.eg/jusoor-schedule-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://basmatnour.org.eg/jusoor-schedule.html"/>
+  </url>
+  <url>
+    <loc>https://basmatnour.org.eg/jusoor-schedule-en.html</loc>
+    <lastmod>2026-12-17</lastmod>
+    <changefreq>weekly</changefreq>
+    <priority>0.6</priority>
+    <xhtml:link rel="alternate" hreflang="ar" href="https://basmatnour.org.eg/jusoor-schedule.html"/>
+    <xhtml:link rel="alternate" hreflang="en" href="https://basmatnour.org.eg/jusoor-schedule-en.html"/>
+    <xhtml:link rel="alternate" hreflang="x-default" href="https://basmatnour.org.eg/jusoor-schedule.html"/>
+  </url>
+  <url>
     <loc>https://basmatnour.org.eg/jusoor-en.html</loc>
     <lastmod>2026-12-11</lastmod>
     <changefreq>monthly</changefreq>
