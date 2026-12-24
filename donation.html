@@ -94,6 +94,7 @@
 .note{background:#fff7e0;border:2px solid var(--gold);border-radius:14px;padding:14px 18px;font-size:14.5px;color:#3a4b59;margin-top:20px;text-align:start}
 .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
 .cats.three,.cats.five{grid-template-columns:repeat(3,1fr)}
+.cats.two{grid-template-columns:repeat(2,1fr)}
 .cat{cursor:pointer;transition:transform .15s,box-shadow .15s;background:#fff;border-radius:22px;padding:26px 26px 24px;box-shadow:0 8px 28px rgba(15,42,71,.08);border-top:6px solid var(--teal);display:flex;flex-direction:column;gap:10px}
 .cat:nth-child(even){border-color:var(--sun)}
 .cat:nth-child(4n){border-color:var(--gold)}
@@ -132,9 +133,9 @@
 .nav ul a{padding:5px 11px;font-size:13.5px}
 .nav ul a.on{background:var(--gold);color:var(--ink)}
 }
-@media(max-width:1100px){.cats,.cats.three,.cats.five{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1100px){.cats,.cats.two,.cats.three,.cats.five{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
-.cats,.cats.three,.cats.five,.ways,.steps4{grid-template-columns:1fr}
+.cats,.cats.two,.cats.three,.cats.five,.ways,.steps4{grid-template-columns:1fr}
 .opts,.opts.one,.fgrid.two{grid-template-columns:1fr}
 .wizbody{padding:24px 20px}
 .wizbar button{font-size:12.5px;padding:12px 4px;gap:6px}
@@ -185,11 +186,14 @@
     <div class="eyebrow">مجالات الدعم</div>
     <h2>المجالات المتاحة</h2>
     <p class="sub">اختار المجال اللي يهمك، ولو تحب حدد التفصيل جواه، وقولّه لفريق الجمعية.</p>
-    <div class="cats three">
+    <div class="cats two">
+      <!-- HIDDEN-CARD:orphan — مخفي مؤقتًا ٢٤ ديسمبر ٢٠٢٦ بطلب من نور. يترجع بشيل علامتي التعليق دول. -->
+      <!--
       <div class="cat" data-pick="كفالة اليتيم">
         <h3>كفالة اليتيم</h3>
         <p>دعم مستمر لطفل من أبناء دور الرعاية: مصاريف الدراسة والمعيشة والأنشطة، والفريق يوضح لك تفاصيل الكفالة قبل التحصيل.</p>
       </div>
+      -->
       <div class="cat" data-pick="الدعم النفسي والمجتمعي">
         <h3>الدعم النفسي والمجتمعي</h3>
         <p>جلسات وبرامج نفسية، ودعم قانوني وأسري، وقوافل طبية للشباب وأسرهم.</p>
@@ -206,10 +210,13 @@
         <h3>دعم مبادرة جسور</h3>
         <p>رعاية النسخة الثالثة من مبادرة جسور الرمضانية (رمضان 2027): 16 فريق رجال و8 فرق سيدات، ومنتخب جسور للناشئين تحت 17 سنة.</p>
       </div>
+      <!-- HIDDEN-CARD:social-assistance — مخفي مؤقتًا ٢٤ ديسمبر ٢٠٢٦ بطلب من نور. يترجع بشيل علامتي التعليق دول. -->
+      <!--
       <div class="cat" data-pick="المساعدات الاجتماعية">
         <h3>المساعدات الاجتماعية</h3>
         <p>حالات إنسانية حرجة، ومصاريف دراسة، وعلاج، وصدقات جارية للأسر الأولى بالرعاية.</p>
       </div>
+      -->
     </div>
   </div>
 </section>

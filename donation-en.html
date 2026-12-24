@@ -94,6 +94,7 @@
 .note{background:#fff7e0;border:2px solid var(--gold);border-radius:14px;padding:14px 18px;font-size:14.5px;color:#3a4b59;margin-top:20px;text-align:start}
 .cats{display:grid;grid-template-columns:repeat(4,1fr);gap:18px;margin-top:34px}
 .cats.three,.cats.five{grid-template-columns:repeat(3,1fr)}
+.cats.two{grid-template-columns:repeat(2,1fr)}
 .cat{cursor:pointer;transition:transform .15s,box-shadow .15s;background:#fff;border-radius:22px;padding:26px 26px 24px;box-shadow:0 8px 28px rgba(15,42,71,.08);border-top:6px solid var(--teal);display:flex;flex-direction:column;gap:10px}
 .cat:nth-child(even){border-color:var(--sun)}
 .cat:nth-child(4n){border-color:var(--gold)}
@@ -132,9 +133,9 @@
 .nav ul a{padding:5px 11px;font-size:13.5px}
 .nav ul a.on{background:var(--gold);color:var(--ink)}
 }
-@media(max-width:1100px){.cats,.cats.three,.cats.five{grid-template-columns:repeat(2,1fr)}}
+@media(max-width:1100px){.cats,.cats.two,.cats.three,.cats.five{grid-template-columns:repeat(2,1fr)}}
 @media(max-width:900px){
-.cats,.cats.three,.cats.five,.ways,.steps4{grid-template-columns:1fr}
+.cats,.cats.two,.cats.three,.cats.five,.ways,.steps4{grid-template-columns:1fr}
 .opts,.opts.one,.fgrid.two{grid-template-columns:1fr}
 .wizbody{padding:24px 20px}
 .wizbar button{font-size:12.5px;padding:12px 4px;gap:6px}
@@ -186,11 +187,14 @@
     <div class="eyebrow">Where it goes</div>
     <h2>Support areas</h2>
     <p class="sub">Choose the area that matters to you, add a detail inside it if you like, and tell the association's team.</p>
-    <div class="cats three">
+    <div class="cats two">
+      <!-- HIDDEN-CARD:orphan — مخفي مؤقتًا ٢٤ ديسمبر ٢٠٢٦ بطلب من نور. يترجع بشيل علامتي التعليق دول. -->
+      <!--
       <div class="cat" data-pick="Orphan sponsorship">
         <h3>Orphan sponsorship</h3>
         <p>Ongoing support for a child in residential care: study costs, living costs and activities. The team explains the sponsorship details before the collection.</p>
       </div>
+      -->
       <div class="cat" data-pick="Community and psychological support">
         <h3>Community and psychological support</h3>
         <p>Counselling and psychological programmes, legal and family support, and medical caravans for young people and their families.</p>
@@ -207,10 +211,13 @@
         <h3>Support the Jusoor initiative</h3>
         <p>Sponsoring the third Jusoor Ramadan initiative (Ramadan 2027): 16 men's teams and 8 women's teams, plus the Jusoor U17 team.</p>
       </div>
+      <!-- HIDDEN-CARD:social-assistance — مخفي مؤقتًا ٢٤ ديسمبر ٢٠٢٦ بطلب من نور. يترجع بشيل علامتي التعليق دول. -->
+      <!--
       <div class="cat" data-pick="Social assistance">
         <h3>Social assistance</h3>
         <p>Urgent humanitarian cases, school costs, treatment, and ongoing charity for families most in need.</p>
       </div>
+      -->
     </div>
   </div>
 </section>
