@@ -403,3 +403,24 @@ section.regs:after,section#links:after,section#sponsors:after{width:320px;height
 .tklab{background:#ff7a1a!important;color:#fff!important}
 .tkt a::after{background:#ff7a1a!important}
 @media(max-width:380px){.follow{gap:8px!important;padding:6px 8px!important}.follow .ft b{font-size:13px!important;white-space:nowrap}.follow .fl{gap:6px!important}.follow .fl a{width:28px!important;height:28px!important}.follow .fl a svg{width:15px!important;height:15px!important}}
+
+/* ===== nav-fix (26 Dec 2026): single-line desktop header ===== */
+@media(min-width:901px){
+  .nav .wrap{height:auto;min-height:70px;flex-wrap:nowrap;gap:10px}
+  .nav ul{flex-wrap:nowrap;gap:2px}
+  .nav ul a{white-space:nowrap;padding:8px 10px;font-size:15px}
+  .brand{flex:none}
+  .brand span{white-space:nowrap}
+}
+@media(min-width:901px) and (max-width:1366px){
+  .nav ul a{padding:6px 7px;font-size:13.5px}
+  .brand img{height:40px}
+}
+@media(min-width:901px) and (max-width:1150px){
+  .nav ul a{padding:5px 6px;font-size:13px}
+  .nav ul li:nth-child(9),.nav ul li:nth-child(10){display:none}
+  .brand img{height:38px}
+}
+@media(min-width:1300px){
+  .nav ul a{padding:8px 12px}
+}
