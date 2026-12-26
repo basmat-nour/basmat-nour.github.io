@@ -424,3 +424,23 @@ section.regs:after,section#links:after,section#sponsors:after{width:320px;height
 @media(min-width:1300px){
   .nav ul a{padding:8px 12px}
 }
+
+/* ===== nav-fit v3 (26 Dec 2026): one-line header from 1101px, burger below ===== */
+@media(min-width:1101px){
+  header.nav > .wrap{max-width:1240px;padding-inline:16px;gap:8px}
+  .nav ul{gap:2px;flex-wrap:nowrap}
+  .nav ul a{white-space:nowrap;padding:6px 7px;font-size:13px}
+  .brand{flex:none}
+  .brand img{height:36px}
+  .brand span{white-space:nowrap;font-size:13px}
+}
+@media(min-width:1101px) and (max-width:1366px){
+  .nav ul li:nth-child(9),.nav ul li:nth-child(10){display:none}
+}
+@media(max-width:1100px){
+  .nav ul{display:none;position:absolute;top:70px;inset-inline:0;background:var(--ink);flex-direction:column;padding:12px 22px 20px;gap:2px}
+  .nav ul li:nth-child(n){display:block}
+  .nav .wrap{position:relative}
+  .burger{display:block;color:#fff;font-size:28px;cursor:pointer;padding:6px 10px}
+  .brand span{font-size:15px}
+}
